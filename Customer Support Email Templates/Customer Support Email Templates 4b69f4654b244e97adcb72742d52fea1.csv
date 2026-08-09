@@ -1,0 +1,16 @@
+﻿Template Name,Active,Audience,Last Reviewed,Situation,Team,Template ID
+Customer — Knowledge Base Resolution,Yes,Customer,"August 9, 2026",KB Resolution,Support,MAIL-TPL-003
+Customer — Outage / Incident Update,Yes,Customer,"August 9, 2026",Progress Update,"Data Engineering, Frontend, Middleware, Support",MAIL-TPL-015
+Customer — RCA / Detailed Resolution,Yes,Customer,"August 9, 2026",RCA,Support,MAIL-TPL-009
+Customer — Resolution / Fix Implemented,Yes,Customer,"August 9, 2026",Resolution,Support,MAIL-TPL-008
+Internal Engineering — Escalation Request,Yes,Engineering,"August 9, 2026",Engineering Escalation,"Data Engineering, Data Science, Frontend, Middleware",MAIL-TPL-004
+Customer — Waiting on Business Confirmation,Yes,Customer,"August 9, 2026",Progress Update,"Business, Support",MAIL-TPL-013
+Customer — Acknowledge New Support Case,Yes,Customer,"August 9, 2026",Acknowledgement,Support,MAIL-TPL-001
+Customer — Request Clarification,Yes,Customer,"August 9, 2026",Clarification,Support,MAIL-TPL-002
+Internal Engineering — ETA Follow-up,Yes,Engineering,"August 9, 2026",ETA Request,"Data Engineering, Data Science, Frontend, Middleware",MAIL-TPL-007
+Customer — Engineering Team Is Investigating,Yes,Customer,"August 9, 2026",Progress Update,Support,MAIL-TPL-006
+Customer — Case Closure,Yes,Customer,"August 9, 2026",Closure,Support,MAIL-TPL-010
+Internal Business — Clarification / Decision Required,Yes,Business,"August 9, 2026",Business Escalation,Business,MAIL-TPL-005
+Customer — Cannot Reproduce / More Evidence Required,Yes,Customer,"August 9, 2026",Clarification,"Data Engineering, Data Science, Frontend, Middleware, Support",MAIL-TPL-014
+Internal Support — Customer Update Summary,Yes,Internal Support,"August 9, 2026",Progress Update,Support,MAIL-TPL-011
+Internal Engineering — Resolution Confirmation,Yes,Engineering,"August 9, 2026",Resolution,"Data Engineering, Data Science, Frontend, Middleware",MAIL-TPL-012

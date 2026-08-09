@@ -1,0 +1,56 @@
+[
+  {
+    "template_id": "JIRA-TPL-001",
+    "name": "Standard Engineering Bug",
+    "issue_type": "Bug",
+    "team": "Cross-functional",
+    "project_key": "ENG",
+    "priority": "Medium",
+    "required_fields": ["Support Case ID", "Customer", "Product", "Environment", "Expected Behavior", "Actual Behavior", "Customer Impact", "Acceptance Criteria"]
+  },
+  {
+    "template_id": "JIRA-TPL-002",
+    "name": "Data Engineering Issue",
+    "issue_type": "Data Quality",
+    "team": "Data Engineering",
+    "project_key": "DATA",
+    "priority": "High",
+    "required_fields": ["Support Case ID", "Customer", "Product", "Environment", "Database", "Schema", "Table", "Pipeline", "Expected", "Actual", "Customer Impact", "Data Quality Checks", "Engineering Actions", "Acceptance Criteria"]
+  },
+  {
+    "template_id": "JIRA-TPL-003",
+    "name": "Data Science / Model Issue",
+    "issue_type": "Investigation",
+    "team": "Data Science",
+    "project_key": "DS",
+    "priority": "High",
+    "required_fields": ["Support Case ID", "Customer", "Product", "Model", "Model Version", "Feature Set", "Scoring Date", "Expected", "Actual", "Customer Impact", "RCA", "Acceptance Criteria"]
+  },
+  {
+    "template_id": "JIRA-TPL-004",
+    "name": "Frontend Bug",
+    "issue_type": "Bug",
+    "team": "Frontend",
+    "project_key": "FE",
+    "priority": "Medium",
+    "required_fields": ["Support Case ID", "Customer", "Application", "Environment", "Page", "Feature", "Browser", "Expected", "Actual", "Steps to Reproduce", "Acceptance Criteria"]
+  },
+  {
+    "template_id": "JIRA-TPL-005",
+    "name": "Middleware / API Issue",
+    "issue_type": "Bug",
+    "team": "Middleware",
+    "project_key": "MW",
+    "priority": "High",
+    "required_fields": ["Support Case ID", "Customer", "Environment", "Endpoint", "Method", "Service", "Expected Response", "Actual Response", "Customer Impact", "Acceptance Criteria"]
+  },
+  {
+    "template_id": "JIRA-TPL-008",
+    "name": "Business Requirement / Clarification",
+    "issue_type": "Business Requirement",
+    "team": "Business",
+    "project_key": "BIZ",
+    "priority": "Medium",
+    "required_fields": ["Support Case ID", "Customer", "Current Behavior", "Expected Behavior", "Business Questions", "Acceptance Criteria"]
+  }
+]

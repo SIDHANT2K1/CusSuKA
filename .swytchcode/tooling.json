@@ -1,0 +1,24 @@
+{
+  "editor": "codex",
+  "version": "2.20.4",
+  "mode": "sandbox",
+  "integrations": {
+    "gmail": { "enabled": true },
+    "notion": { "enabled": true },
+    "jira": { "enabled": true },
+    "resend": { "enabled": true },
+    "github": { "enabled": true }
+  },
+  "tools": {
+    "gmail.send_email": { "enabled": true },
+    "gmail.list_messages": { "enabled": true },
+    "notion.search": { "enabled": true },
+    "notion.create_page": { "enabled": true },
+    "notion.get_page": { "enabled": true },
+    "jira.create_issue": { "enabled": true },
+    "jira.get_issue": { "enabled": true },
+    "jira.update_issue": { "enabled": true },
+    "resend.send_email": { "enabled": true },
+    "github.search_code": { "enabled": true }
+  }
+}

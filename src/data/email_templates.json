@@ -1,0 +1,74 @@
+[
+  {
+    "template_id": "MAIL-TPL-001",
+    "name": "Customer — Acknowledge New Support Case",
+    "audience": "Customer",
+    "situation": "Acknowledgement",
+    "subject_pattern": "Re: {original_subject} — Support Case {case_id}",
+    "body_template": "Hi {customer_name},\n\nThank you for reaching out to Support.\n\nWe have created Support Case {case_id} for your query regarding '{summary}'. Our team is analyzing the details and will provide an update shortly.\n\nSupport Case: {case_id}\n\nBest regards,\nSupport Team",
+    "action_items": ["Customer can reply with additional screenshots or timestamps if available."]
+  },
+  {
+    "template_id": "MAIL-TPL-002",
+    "name": "Customer — Request Clarification",
+    "audience": "Customer",
+    "situation": "Clarification",
+    "subject_pattern": "Action Required: Clarification needed for Support Case {case_id}",
+    "body_template": "Hi {customer_name},\n\nTo help us investigate Support Case {case_id} ('{summary}'), could you please provide the following details:\n\n1. {clarification_question_1}\n2. {clarification_question_2}\n\nOnce received, we will proceed immediately with our analysis.\n\nBest regards,\nSupport Team",
+    "action_items": ["Provide requested parameters / screenshots."]
+  },
+  {
+    "template_id": "MAIL-TPL-003",
+    "name": "Customer — Knowledge Base Resolution",
+    "audience": "Customer",
+    "situation": "KB Resolution",
+    "subject_pattern": "Resolution: {original_subject} — Support Case {case_id}",
+    "body_template": "Hi {customer_name},\n\nThank you for contacting support regarding '{summary}'.\n\nBased on our approved Knowledge Base ({kb_id} — {kb_title}):\n\n{kb_resolution_content}\n\nClear Action Items:\n1. Review the guidance provided above for your dashboard/reporting query.\n2. Reply to this email if you need custom population filtering applied.\n\nSupport Case {case_id} has been marked as resolved.\n\nBest regards,\nSupport Team",
+    "action_items": ["Review KB response", "Confirm if further customization is needed."]
+  },
+  {
+    "template_id": "MAIL-TPL-004",
+    "name": "Internal Engineering — Escalation Request",
+    "audience": "Engineering",
+    "situation": "Engineering Escalation",
+    "subject_pattern": "[Action Required] Escalation: Support Case {case_id} / Jira {jira_id} — {summary}",
+    "body_template": "Hi {poc_name} ({team_name}),\n\nWe received a customer support issue that requires your team's technical investigation.\n\nIssue Details:\n- Support Case: {case_id}\n- Jira Ticket: {jira_id}\n- Customer: {customer_name}\n- Product/Env: {product_env}\n- Summary: {summary}\n- Expected: {expected_behavior}\n- Actual: {actual_behavior}\n- Impact: {business_impact}\n\nWhy routed to {team_name}:\n{routing_rationale}\n\nCurrent RCA Status:\nNot confirmed — Pending engineering investigation.\n\nAction Items Required from {team_name}:\n1. Inspect pipeline execution logs, database tables, models, or service endpoints for error causes.\n2. Confirm Root Cause Analysis (RCA) in Jira {jira_id}.\n3. Provide estimated timeline (ETA) and next resolution steps.\n4. Update Jira status once remediation is deployed.\n\nCustomer Expectation:\n{customer_expectation}\n\nThanks,\nSupport Operations",
+    "action_items": ["Investigate issue logs/code", "Provide confirmed RCA in Jira", "Share ETA & next steps", "Notify support upon deployment"]
+  },
+  {
+    "template_id": "MAIL-TPL-005",
+    "name": "Internal Business — Clarification / Decision Required",
+    "audience": "Business",
+    "situation": "Business Escalation",
+    "subject_pattern": "[Action Required] Business Clarification: Support Case {case_id} — {summary}",
+    "body_template": "Hi {poc_name} (Business Team),\n\nWe received a customer inquiry regarding business rules / definitions that require your policy decision.\n\nCase Context:\n- Support Case: {case_id}\n- Customer: {customer_name}\n- Query: {summary}\n- Customer Expectation: {customer_expectation}\n\nAction Items Required from Business Team:\n1. Confirm the official business rule / metric inclusion definition.\n2. Decide whether patient population rules should be adjusted for this customer.\n3. Reply with the customer-facing response rationale.\n\nThanks,\nSupport Operations",
+    "action_items": ["Define official business rule", "Approve/reject policy adjustment", "Provide customer-facing rationale"]
+  },
+  {
+    "template_id": "MAIL-TPL-006",
+    "name": "Customer — Engineering Team Is Investigating",
+    "audience": "Customer",
+    "situation": "Progress Update",
+    "subject_pattern": "Update: Support Case {case_id} — Engineering Investigation in Progress",
+    "body_template": "Hi {customer_name},\n\nWe have completed our initial assessment for Support Case {case_id} ('{summary}') and escalated the ticket to our {team_name} engineering team (Jira {jira_id}).\n\nThe engineering team is actively investigating the underlying data pipeline / technical service.\n\nNext Steps:\n- We are awaiting confirmed investigation findings and ETA from engineering.\n- We will keep you updated as soon as new progress is confirmed.\n\nBest regards,\nSupport Team",
+    "action_items": ["No immediate customer action needed. Await engineering progress update."]
+  },
+  {
+    "template_id": "MAIL-TPL-008",
+    "name": "Customer — Resolution / Fix Implemented",
+    "audience": "Customer",
+    "situation": "Resolution",
+    "subject_pattern": "Resolved: Support Case {case_id} — Issue Fixed",
+    "body_template": "Hi {customer_name},\n\nWe are pleased to inform you that Support Case {case_id} ('{summary}') has been resolved.\n\nRoot Cause:\n{confirmed_rca}\n\nResolution & Validation:\n{fix_details}\n\nAction Items for Customer:\n1. Refresh your dashboard / rerun your report to confirm the updated results.\n2. Reply to this email if you observe any further discrepancies.\n\nBest regards,\nSupport Team",
+    "action_items": ["Refresh dashboard/report", "Verify resolved values"]
+  },
+  {
+    "template_id": "MAIL-TPL-013",
+    "name": "Customer — Waiting on Business Confirmation",
+    "audience": "Customer",
+    "situation": "Progress Update",
+    "subject_pattern": "Update: Support Case {case_id} — Business Review in Progress",
+    "body_template": "Hi {customer_name},\n\nThank you for your patience. Regarding Support Case {case_id} ('{summary}'), we are currently reviewing the underlying business definition and inclusion rules with our Product & Business team.\n\nWe will share the confirmed business decision and updated guidance as soon as the review completes.\n\nBest regards,\nSupport Team",
+    "action_items": ["Await business policy review."]
+  }
+]

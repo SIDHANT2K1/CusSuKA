@@ -1,0 +1,50 @@
+{
+  "Data Engineering": {
+    "team_name": "Data Engineering",
+    "primary_poc": "Sidhant Thakur (Lead Data Engineer)",
+    "poc_email": "de-lead@company.com",
+    "backup_poc": "Ananya Sharma (Senior ETL Engineer)",
+    "jira_project": "DATA",
+    "escalation_level": "L2"
+  },
+  "Data Science": {
+    "team_name": "Data Science",
+    "primary_poc": "Rahul Verma (Lead ML Engineer)",
+    "poc_email": "ds-lead@company.com",
+    "backup_poc": "Priya Patel (Data Scientist)",
+    "jira_project": "DS",
+    "escalation_level": "L2"
+  },
+  "Frontend": {
+    "team_name": "Frontend UI",
+    "primary_poc": "Aarav Gupta (Lead Frontend Engineer)",
+    "poc_email": "fe-lead@company.com",
+    "backup_poc": "Neha Kapoor (UI Engineer)",
+    "jira_project": "FE",
+    "escalation_level": "L2"
+  },
+  "Middleware": {
+    "team_name": "Middleware / API Services",
+    "primary_poc": "Vikram Singh (Backend Architect)",
+    "poc_email": "mw-lead@company.com",
+    "backup_poc": "Rohan Mehta (API Engineer)",
+    "jira_project": "MW",
+    "escalation_level": "L2"
+  },
+  "Business": {
+    "team_name": "Product & Business Operations",
+    "primary_poc": "Kavita Reddy (Product Manager)",
+    "poc_email": "product-ops@company.com",
+    "backup_poc": "Amit Roy (Business Analyst)",
+    "jira_project": "BIZ",
+    "escalation_level": "L2"
+  },
+  "Support": {
+    "team_name": "Customer Support Operations",
+    "primary_poc": "Support Operations Team",
+    "poc_email": "support@company.com",
+    "backup_poc": "Tier 2 Support Specialist",
+    "jira_project": "SUP",
+    "escalation_level": "L1"
+  }
+}

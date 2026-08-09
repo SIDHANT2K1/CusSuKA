@@ -1,0 +1,74 @@
+[
+  {
+    "knowledge_id": "KB-HC-001",
+    "title": "Fever / Acute Febrile Illness SOP & Definition",
+    "category": "Healthcare Data",
+    "domain": "General Medicine",
+    "status": "Active",
+    "content": "History, duration, temperature/vitals, associated symptoms, exposure history and physical examination. Paracetamol/acetaminophen may be considered for fever. Red flags: Difficulty breathing, altered mental status, seizure, severe dehydration, persistent vomiting, chest pain, shock/very low blood pressure.",
+    "keywords": ["fever", "febrile", "temperature", "infection", "paracetamol"]
+  },
+  {
+    "knowledge_id": "KB-HC-002",
+    "title": "Common Cold / Viral Upper Respiratory Infection",
+    "category": "Healthcare Data",
+    "domain": "Respiratory",
+    "status": "Active",
+    "content": "Upper-respiratory symptoms. Rest, fluids and supportive care. Antibiotics are generally not indicated for viral colds. Red flags: Breathing difficulty, severe dehydration, persistent high fever.",
+    "keywords": ["cold", "viral", "cough", "runny nose", "respiratory"]
+  },
+  {
+    "knowledge_id": "KB-HC-003",
+    "title": "Active Patient Count Definition & Calculation Rules",
+    "category": "Business",
+    "domain": "Metrics & Business Rules",
+    "status": "Active",
+    "content": "Active Patient Count represents the number of unique patients meeting the approved inclusion criteria during the selected reporting period. Rules: Count unique patient identifiers, apply approved population rules, apply reporting period, exclude records that fail validation rules. Discrepancies between dashboard and source often occur if data pipeline refresh excluded records or filtering logic changed.",
+    "keywords": ["patient count", "active patient", "dashboard", "metric", "discrepancy", "july report", "patient population"]
+  },
+  {
+    "knowledge_id": "KB-HC-004",
+    "title": "Standard Healthcare Data Quality Checks",
+    "category": "Data Engineering",
+    "domain": "Data Pipelines",
+    "status": "Active",
+    "content": "Checks: missing required fields, duplicate records, invalid dates, unexpected record volumes, schema changes, incomplete data loads, source-to-target reconciliation. Alert threshold: daily record count changes > 30% triggers Data Engineering pipeline investigation.",
+    "keywords": ["data quality", "refresh", "etl", "pipeline", "record count", "reconciliation", "missing data", "1180", "1250"]
+  },
+  {
+    "knowledge_id": "KB-HC-005",
+    "title": "Risk Scoring Model & Cohort Calculation",
+    "category": "Data Science",
+    "domain": "Predictive Models",
+    "status": "Active",
+    "content": "Risk scores are computed using patient demographics, diagnosis codes, and recent encounter frequency. Changes across releases occur when feature weights are updated, model retraining completes, or underlying diagnostic code weights change. Managed by Data Science team.",
+    "keywords": ["risk score", "cohort", "model", "prediction", "scoring", "algorithm", "data science"]
+  },
+  {
+    "knowledge_id": "KB-HC-006",
+    "title": "Dashboard UI & Multi-Select Filter Component",
+    "category": "Frontend",
+    "domain": "UI Framework",
+    "status": "Active",
+    "content": "The analytics dashboard UI relies on stateful filter components. Multi-selection state bugs may prevent URL parameter synchronization or query payload construction. Managed by Frontend team.",
+    "keywords": ["dashboard", "filter", "ui", "multi-select", "frontend", "rendering", "browser"]
+  },
+  {
+    "knowledge_id": "KB-HC-007",
+    "title": "Middleware API & Gateway Integration",
+    "category": "Middleware",
+    "domain": "API Gateway",
+    "status": "Active",
+    "content": "Reports and metrics endpoints are routed through the Gateway API. 500 errors typically indicate upstream service timeouts, unhandled payload parsing errors, or expired authentication tokens. Managed by Middleware team.",
+    "keywords": ["api", "500 error", "endpoint", "middleware", "gateway", "service error", "timeout"]
+  },
+  {
+    "knowledge_id": "KB-HC-008",
+    "title": "Patient Population Inclusion & Exclusion Criteria",
+    "category": "Business",
+    "domain": "Business Rules",
+    "status": "Active",
+    "content": "Inclusion criteria require at least one active clinical encounter within the last 12 months. Inactive, transferred, or unverified records are automatically excluded according to business policy. Custom inclusion requests require Business POC review.",
+    "keywords": ["exclusion", "inclusion", "excluded patients", "population", "business rule", "segment"]
+  }
+]

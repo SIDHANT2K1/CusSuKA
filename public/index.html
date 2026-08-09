@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Customer Support Knowledge Operations Agent</title>
+  <meta name="description" content="AI-powered Customer Support Knowledge Agent automating email understanding, Notion KB retrieval, Jira ticket creation, team routing, and actionable customer resolution emails.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo-icon">⚡</div>
+        <div class="brand-text">
+          <h1>CusSuKA Support AI Agent</h1>
+          <span class="subtitle">Powered by Swytchcode APIs (Gmail • Notion • Jira • Resend • GitHub)</span>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span class="badge badge-kernel">Gmail Swytchcode Active</span>
+        <span class="badge badge-domain">Healthcare Analytics Domain</span>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs">
+      <button class="tab-btn active" id="tabBtnSimulator" onclick="switchTab('simulator')">
+        <span class="icon">⚡</span> Live Workflow Simulator
+      </button>
+      <button class="tab-btn" id="tabBtnCases" onclick="switchTab('cases')">
+        <span class="icon">📋</span> Case Lifecycle Manager
+      </button>
+      <button class="tab-btn" id="tabBtnKB" onclick="switchTab('kb')">
+        <span class="icon">📚</span> Notion Knowledge Base
+      </button>
+      <button class="tab-btn" id="tabBtnTemplates" onclick="switchTab('templates')">
+        <span class="icon">📐</span> Templates & POCs
+      </button>
+      <button class="tab-btn" id="tabBtnArchitecture" onclick="switchTab('architecture')">
+        <span class="icon">🗺️</span> Architecture Map
+      </button>
+    </nav>
+
+    <!-- Tab 1: Live Simulator -->
+    <main id="tab-simulator" class="tab-content active">
+      <!-- Gmail Direct Integration & Auto-Ingestion Monitor Bar -->
+      <section class="card gmail-monitor-card">
+        <div class="gmail-monitor-header">
+          <div class="gmail-title">
+            <span class="gmail-icon">📧</span>
+            <div>
+              <h3>Gmail Direct Inbox Monitor (<span id="monitoredAccountSpan" style="color: var(--accent-cyan);">sidhantthakur2001@gmail.com</span>)</h3>
+              <p class="gmail-sub">Monitoring incoming emails for <strong>sidhantthakur2001@gmail.com</strong> via Swytchcode. Select any incoming header below to auto-populate Step-1.</p>
+            </div>
+          </div>
+          <div class="gmail-actions">
+            <button class="btn btn-secondary btn-sm" onclick="syncGmailNow()">🔄 Sync Gmail Inbox</button>
+            <span class="badge badge-monitor" id="autoMonitorBadge">● Real-time Monitoring Active</span>
+          </div>
+        </div>
+
+        <div class="form-group style-mb0">
+          <label for="gmailHeaderSelector"><strong>Select Incoming Mail Header for sidhantthakur2001@gmail.com:</strong></label>
+          <select id="gmailHeaderSelector" class="form-select gmail-select" onchange="autoIngestGmailHeader()">
+            <option value="">-- Fetching incoming emails for sidhantthakur2001@gmail.com... --</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="simulator-grid style-mt">
+        <!-- Input Panel (Auto-Populated from Gmail) -->
+        <section class="card input-card">
+          <div class="card-header">
+            <h2>Step-1: Gmail Ingestion (Auto-Populated)</h2>
+            <span class="step-tag">Step 1 — Gmail Ingestion</span>
+          </div>
+
+          <div class="form-group">
+            <label for="senderInput">Customer Name & Email:</label>
+            <input type="text" id="senderInput" class="form-control" placeholder="e.g. David Miller (metrohealth.org)">
+          </div>
+
+          <div class="form-group">
+            <label for="subjectInput">Subject Line:</label>
+            <input type="text" id="subjectInput" class="form-control" placeholder="e.g. Patient count changed after latest refresh">
+          </div>
+
+          <div class="form-group">
+            <label for="bodyInput">Email Body:</label>
+            <textarea id="bodyInput" class="form-control textarea" rows="7" placeholder="Incoming customer email body..."></textarea>
+          </div>
+
+          <button id="btnRunAgent" class="btn btn-primary" onclick="runAgentWorkflow()">
+            <span class="btn-icon">🚀</span> Run AI Support Agent Workflow
+          </button>
+        </section>
+
+        <!-- Execution & Output Panel -->
+        <section class="card output-card">
+          <div class="card-header">
+            <h2>Agent Execution & Triage Engine</h2>
+            <span id="execStatusBadge" class="status-badge status-idle">Ready to Process</span>
+          </div>
+
+          <!-- Step Progress Visualizer -->
+          <div class="stepper-container" id="stepperContainer">
+            <div class="step-item" id="step-1"><div class="step-num">1</div><div class="step-label">Ingest Email</div></div>
+            <div class="step-item" id="step-2"><div class="step-num">2</div><div class="step-label">Extract Context</div></div>
+            <div class="step-item" id="step-3"><div class="step-num">3</div><div class="step-label">Generate Case ID</div></div>
+            <div class="step-item" id="step-4"><div class="step-num">4</div><div class="step-label">Notion Search</div></div>
+            <div class="step-item" id="step-5"><div class="step-num">5</div><div class="step-label">Classify Issue</div></div>
+            <div class="step-item" id="step-6"><div class="step-num">6</div><div class="step-label">Jira Ticket</div></div>
+            <div class="step-item" id="step-7"><div class="step-num">7</div><div class="step-label">Draft Action Mails</div></div>
+            <div class="step-item" id="step-8"><div class="step-num">8</div><div class="step-label">Swytchcode Send</div></div>
+          </div>
+
+          <!-- Results Output Box -->
+          <div class="output-content" id="outputContent">
+            <div class="placeholder-msg">
+              <div class="placeholder-icon">🤖</div>
+              <h3>AI Support Agent is Ready</h3>
+              <p>Select a mail header for <strong>sidhantthakur2001@gmail.com</strong> from the dropdown above to auto-populate Step-1, then click "Run AI Support Agent Workflow".</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Tab 2: Case Manager -->
+    <main id="tab-cases" class="tab-content">
+      <section class="card full-card">
+        <div class="card-header">
+          <h2>Support Case Lifecycle Manager</h2>
+          <button class="btn btn-secondary btn-sm" onclick="fetchCases()">🔄 Refresh Cases</button>
+        </div>
+        <div id="casesListContainer">
+          <p class="text-muted">Loading cases...</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Tab 3: Knowledge Base -->
+    <main id="tab-kb" class="tab-content">
+      <section class="card full-card">
+        <div class="card-header">
+          <h2>Notion Company Knowledge Base</h2>
+          <div class="search-box">
+            <input type="text" id="kbSearchInput" class="form-control" placeholder="Search Notion KB by keyword..." onkeyup="filterKB()">
+          </div>
+        </div>
+        <div id="kbListContainer" class="kb-grid">
+          <p class="text-muted">Loading knowledge articles...</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Tab 4: Templates & POCs -->
+    <main id="tab-templates" class="tab-content">
+      <div class="two-col-grid">
+        <section class="card">
+          <div class="card-header">
+            <h2>Jira Engineering Templates</h2>
+          </div>
+          <div id="jiraTemplatesContainer"></div>
+        </section>
+        <section class="card">
+          <div class="card-header">
+            <h2>Customer Support Email Templates</h2>
+          </div>
+          <div id="emailTemplatesContainer"></div>
+        </section>
+      </div>
+      <section class="card full-card style-mt">
+        <div class="card-header">
+          <h2>Team & POC Directory</h2>
+        </div>
+        <div id="pocsContainer" class="pocs-grid"></div>
+      </section>
+    </main>
+
+    <!-- Tab 5: Architecture Map -->
+    <main id="tab-architecture" class="tab-content">
+      <section class="card full-card">
+        <div class="card-header">
+          <h2>End-to-End System Architecture Map</h2>
+        </div>
+        <div class="arch-container">
+          <div class="arch-box box-customer">
+            <div class="arch-title">Customer</div>
+            <div class="arch-sub">Sends Support Email</div>
+          </div>
+          <div class="arch-arrow">➔</div>
+          <div class="arch-box box-gmail">
+            <div class="arch-title">Gmail Integration</div>
+            <div class="arch-sub">Ingest Subject & Body</div>
+          </div>
+          <div class="arch-arrow">➔</div>
+          <div class="arch-box box-agent">
+            <div class="arch-title">AI Support Agent</div>
+            <div class="arch-sub">Swytchcode Kernel</div>
+          </div>
+          <div class="arch-arrow">➔</div>
+          <div class="arch-box box-notion">
+            <div class="arch-title">Notion KB</div>
+            <div class="arch-sub">Domain Knowledge</div>
+          </div>
+        </div>
+
+        <div class="arch-split">
+          <div class="arch-branch branch-kb">
+            <h3>Path 1: Direct KB Resolution</h3>
+            <p>Knowledge ground response ➔ Resend / Gmail ➔ Customer Answer ➔ Case Closed</p>
+          </div>
+          <div class="arch-branch branch-eng">
+            <h3>Path 2: Engineering Escalation</h3>
+            <p>Triage (DE / DS / FE / MW) ➔ Select Jira Template ➔ Create Ticket (Jira API) ➔ Actionable Internal Email to POC ➔ Customer Progress Email ➔ Fix & RCA ➔ Case Closure</p>
+          </div>
+          <div class="arch-branch branch-biz">
+            <h3>Path 3: Business Escalation</h3>
+            <p>Clarify Rules ➔ Actionable Email to Business POC ➔ Customer Review Update ➔ Policy Decision ➔ Final Resolution</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

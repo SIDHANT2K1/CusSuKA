@@ -1,0 +1,69 @@
+[
+  {
+    "id": "email_1",
+    "title": "Email 1: Direct Knowledge Base Question",
+    "sender": "sarah.jenkins@healthclient.com",
+    "customer_name": "Sarah Jenkins (Healthcare Client A)",
+    "subject": "What does Active Patient Count mean?",
+    "body": "Hi Support,\n\nCould you explain what the Active Patient Count metric means in our dashboard?\n\nThanks,\nSarah",
+    "expected_classification": "direct_kb"
+  },
+  {
+    "id": "email_2",
+    "title": "Email 2: Data Engineering Issue (Patient Count Discrepancy)",
+    "sender": "david.miller@metrohealth.org",
+    "customer_name": "David Miller (MetroHealth System)",
+    "subject": "Patient count changed after latest refresh",
+    "body": "Hi Support,\n\nAfter today's refresh, our dashboard shows 1,180 patients for the July report. We expected approximately 1,250 based on our source records.\n\nPlease investigate what changed during the pipeline run.\n\nThanks,\nDavid",
+    "expected_classification": "engineering",
+    "expected_domain": "Data Engineering"
+  },
+  {
+    "id": "email_3",
+    "title": "Email 3: Data Science Issue (Risk Score Discrepancy)",
+    "sender": "carol.white@carenetwork.com",
+    "customer_name": "Carol White (CareNetwork Alliance)",
+    "subject": "Risk score changed unexpectedly",
+    "body": "Hi Support,\n\nThe risk score for our patient cohort changed significantly after the recent model update release. Several medium risk patients are now marked as high risk.\n\nCould you please check why the scoring model output shifted?\n\nThanks,\nCarol",
+    "expected_classification": "engineering",
+    "expected_domain": "Data Science"
+  },
+  {
+    "id": "email_4",
+    "title": "Email 4: Frontend Issue (Dashboard Filter Bug)",
+    "sender": "mark.taylor@apexhealth.com",
+    "customer_name": "Mark Taylor (ApexHealth Partners)",
+    "subject": "Dashboard filter not working",
+    "body": "Hi Support,\n\nThe analytics dashboard is not applying selected multi-select filters correctly when toggling facility options. The UI view remains stuck on the default facility.\n\nPlease investigate this UI issue.\n\nThanks,\nMark",
+    "expected_classification": "engineering",
+    "expected_domain": "Frontend"
+  },
+  {
+    "id": "email_5",
+    "title": "Email 5: Middleware Issue (API 500 Error)",
+    "sender": "tech-ops@regionalcare.org",
+    "customer_name": "Tech Ops (RegionalCare)",
+    "subject": "API returning 500 error",
+    "body": "Hi Support,\n\nOur automated API integration request to endpoint GET /api/v1/patient-report is returning HTTP 500 Internal Server Error starting this morning at 08:00 AM.\n\nPlease investigate the gateway service.\n\nThanks,\nRegionalCare Tech Ops",
+    "expected_classification": "engineering",
+    "expected_domain": "Middleware"
+  },
+  {
+    "id": "email_6",
+    "title": "Email 6: Business Question (Exclusion Rules Clarification)",
+    "sender": "elizabeth.reed@synapsehealth.com",
+    "customer_name": "Elizabeth Reed (Synapse Health)",
+    "subject": "Why are these patients excluded?",
+    "body": "Hi Support,\n\nWe noticed that 45 patients with telehealth-only encounters are excluded from the active population report. Can you explain whether telehealth encounters are valid under the business inclusion rule?\n\nThanks,\nElizabeth",
+    "expected_classification": "business"
+  },
+  {
+    "id": "email_7",
+    "title": "Email 7: Business Request (New Patient Segment)",
+    "sender": "brian.clark@pinnaclemed.com",
+    "customer_name": "Brian Clark (Pinnacle Medical)",
+    "subject": "Can you add another patient segment?",
+    "body": "Hi Support,\n\nWe would like to request a new patient segment filter for Medicare Advantage beneficiaries in our dashboard views.\n\nCan this new capability be added?\n\nThanks,\nBrian",
+    "expected_classification": "business"
+  }
+]
